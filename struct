@@ -1,0 +1,12 @@
+camera_app/
+├── server.py           
+├── pages/
+│   ├── index.html
+│   ├── login.html
+│   ├── register.html
+│   ├── profile.html   
+│   ├── admin.html
+│   └── 404.html
+├── app/
+│   └── photokit.js    
+└── (users.csv, data.csv, logs.csv, static/avatars)

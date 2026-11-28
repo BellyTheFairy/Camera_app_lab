@@ -1,0 +1,3 @@
+login,password_hash,avatar,role
+admin,00016624b1728869:465c99e500113cb29c67861434c54f5e801cd0ba9c9dd992b0394449be648219,static/avatars/default.svg,admin
+reader,07faf7e263717918:36ab9f36273d9ad661a33b54c67eb8b60d36844c746ba7e38bacdae897fb9cc8,static/avatars/default.svg,reader
